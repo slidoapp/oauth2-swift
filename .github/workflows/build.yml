@@ -30,7 +30,7 @@ jobs:
 
     steps:
     - name: checkout
-      uses: actions/checkout@v4
+      uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       with:
         submodules: true
 
@@ -96,7 +96,7 @@ jobs:
 
     steps:
     - name: checkout
-      uses: actions/checkout@v4
+      uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       with:
         submodules: true
 
@@ -127,7 +127,7 @@ jobs:
         test
 
     - name: run xcresulttool
-      uses: slidoapp/xcresulttool@v2.0.0
+      uses: slidoapp/xcresulttool@5a01503503b6963216044ec86f1c130b7666a737 # v2.0.0
       if: always()
       with:
         title: 'results-xcode-tests-${{ matrix.platform }}'
